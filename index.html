@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Attendance Tracker</h1>
+    <p>Daily Attendance and Monthly Reports</p>
+</header>
+
+<main>
+
+    <!-- Add Student -->
+    <section class="card">
+        <h2>Add Student</h2>
+
+        <div class="add-form">
+            <input type="text" id="studentName"
+                placeholder="Enter student name">
+
+            <input type="text" id="rollNumber"
+                placeholder="Enter roll number">
+
+            <button type="button" id="addStudentBtn">
+                Add Student
+            </button>
+        </div>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Student List -->
+    <section class="card">
+        <h2>Student List</h2>
+        <div id="studentList"></div>
+    </section>
+
+    <!-- Daily Attendance -->
+    <section class="card">
+        <h2>Daily Attendance</h2>
+
+        <label for="attendanceDate">Select Date:</label>
+        <input type="date" id="attendanceDate">
+
+        <div id="attendanceList"></div>
+    </section>
+
+    <!-- Monthly Report -->
+    <section class="card">
+        <h2>Monthly Attendance Report</h2>
+
+        <label for="monthPicker">Select Month:</label>
+        <input type="month" id="monthPicker">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Present Days</th>
+                        <th>Absent Days</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
+
+                <tbody id="reportBody"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
